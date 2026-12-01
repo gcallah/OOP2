@@ -36,9 +36,9 @@ int factorial(int n) {
  * up to 40 or 50! That is because this way of proceeding has
  * over-lapping subproblems.
  * */
-int naive_fib(n) {
+int naive_fib(int n) {
     if (n == 0 || n == 1) return 1;
-    else return fib(n - 1) + fib(n - 2);
+    else return naive_fib(n - 1) + naive_fib(n - 2);
 }
 
 
@@ -80,6 +80,7 @@ void towers(int n, int& moves,
  * Our `main()` will exercise the above functions.
  * */
 int main() {
+    /*
     const int DISKS = 4;
     int moves = 0;
     towers(DISKS, moves);
@@ -95,10 +96,16 @@ int main() {
 
     for (int i = 0; i < 8; i++)
         cout << i << " factorial = " << factorial(i) << endl;
-    for (int i = 0; i < 5; i++)
-        cout << i << " fibonacci = " << fib(i) << endl;
+    for (int i = 0; i < n; i++)
+        cout << i << " fibonacci = " << naive_fib(i) << endl;
+        */
+    int n;
+    cout << "What fib num to calc?\n";
+    cin >> n;
+    cout << n << " fibonacci = " << fib(n) << endl;
 
 
+    /*
     for (int i = 0; i < 40; i++)
         cout << i << " in binary: " << base_conv(i, 2) << endl;
 
@@ -110,4 +117,5 @@ int main() {
 
     for (int i = 0; i < 40; i++)
         cout << i << " in base-20: " << base_conv(i, 20) << endl;
+        */
 }

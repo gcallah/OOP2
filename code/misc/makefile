@@ -25,7 +25,7 @@ hello_nm: hello_nm.cpp
 
 mean: mean.cpp 
 
-recursion: recursion.cpp base_conv.cpp
+recursion: recursion.cpp
 
 stl: stl.cpp
 

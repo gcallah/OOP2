@@ -120,3 +120,35 @@ Node* rduplicate(Node* head) {
     if (!head) return nullptr;
     else return new Node(head->data, rduplicate(head->next));
 }
+
+
+/* How we would do this for doubly linked list:
+DblNode* rdup_double(Node* curr, Node* prev) {
+    if (!curr) return nullptr;
+    else return new DblNode(curr->data, prev, rdup_double(curr->next, curr));
+}
+*/
+
+
+class Broodwar : public Starcraft {
+
+    Broodwar(const Broodwar& rhs) : Starcraft(rhs), name(rhs.name) {
+        for(Z* z : zerlings) {
+            zerlings.push_back(new Z(*z));
+        }
+    }
+
+    ~Broodwar() {
+        for(Z* z : zerlings) {
+            delete z;
+        }
+        // Not necessary:
+        // z.clear();
+        // DON'T DO:
+        // delete zerlings;
+    }
+
+    private:
+        vector<Z*> zerlings;
+}
+
