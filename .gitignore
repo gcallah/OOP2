@@ -19,3 +19,4 @@ code/weather/weather
 .paradev/.run.pid
 .paradev/config.local.json
 .venv/
+agents.md
