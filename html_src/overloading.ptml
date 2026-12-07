@@ -19,7 +19,7 @@
         <a href="glossary.html#overloading">overloading</a>
         creates multiple definitions for the same operator. So we can have
         the '[]' operator do the equivalent of array indexing for a
-        <span class="code">vector</span>, while having it do a hash table
+        <span class="code">vector</span>, while having it do a <a href="https://gcallah.github.io/Algocynfas/hashTable.html">hash table</a>
         access for a <span class="code">map</span>.
         Operator overloading takes place through the special syntax
         <span class="code">operator@</span> (where @ represents the operator
